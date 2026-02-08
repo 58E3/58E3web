@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>58E3 · Games</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --accent: #7cffb2;
+            --glass: rgba(255,255,255,0.08);
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Inter', system-ui, sans-serif;
+            background: radial-gradient(circle at top, #0f2027, #000);
+            color: #eaeaea;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 4rem 1rem 2rem;
+        }
+
+        .hero img {
+            max-width: 160px;
+            transition: transform .3s ease;
+        }
+
+        .hero img:hover {
+            transform: scale(1.05) rotate(-1deg);
+        }
+
+        /* Glass container */
+        .glass {
+            max-width: 1080px;
+            margin: auto;
+            padding: 2rem;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,.5);
+        }
+
+        /* Navbar */
+        .navbar {
+            border-radius: 14px;
+            background: rgba(0,0,0,0.6) !important;
+            backdrop-filter: blur(6px);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 4px;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width .3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Game grid */
+        .game-grid {
+            margin-top: 3rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .game-card {
+            background: rgba(0,0,0,.4);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: .25s;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .game-card img {
+            width: 100%;
+            display: block;
+        }
+
+        .game-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px rgba(0,0,0,.6);
+        }
+
+        .game-info {
+            padding: 1rem;
+        }
+
+        .game-info h5 {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            font-size: .9rem;
+            opacity: .7;
+        }
+    </style>
+</head>
+
+<body data-bs-theme="dark">
+
+    <!-- Hero -->
+    <div class="hero">
+        <a href="https://gx.games/games/p5nijh/the-green-cube-in-website/tracks/248ec934-6061-4b7f-bafa-cdfcc949dea1/" target="_blank">
+            <img src="image/spt_player1_58.png" alt="58E3">
+        </a>
+        <h1 class="mt-3">Games của <span style="color:var(--accent)">58E3</span></h1>
+        <p class="text-secondary">Những thứ mình làm cho vui =3</p>
+    </div>
+
+    <!-- Main -->
+    <div class="glass">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">58E3</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="58E3.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="games.html">Games</a></li>
+                        <li class="nav-item"><a class="nav-link" href="musics.html">Musics</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Games -->
+        <div class="game-grid">
+            <a class="game-card" href="The Green Cube 1/The_Green_Cube_1.html">
+                <img src="image/The Green Cube 1.PNG" alt="">
+                <div class="game-info">
+                    <h5>The Green Cube (Original)</h5>
+                </div>
+            </a>
+
+            <a class="game-card" href="The Green Cube 2/The_Green_Cube_2.html">
+                <img src="image/The Green Cube 2.PNG" alt="">
+                <div class="game-info">
+                    <h5>The Green Cube – Point & Click</h5>
+                </div>
+            </a>
+
+            <a class="game-card" href="Light Campaign/Light Campaign.html">
+                <img src="image/Light Campaign.PNG" alt="">
+                <div class="game-info">
+                    <h5>Light Campaign: To the middle</h5>
+                </div>
+            </a>
+
+            <a class="game-card" href="code.html">
+                <img src="image/nothing.png" alt="">
+                <div class="game-info">
+                    <h5>?</h5>
+                </div>
+            </a>
+        </div>
+
+        <footer>
+            © 2026 · 58E3 · Games
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
