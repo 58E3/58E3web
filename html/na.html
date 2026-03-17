@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhập mật mã</title>
+</head>
+<body>
+
+<h2>Nhập mật mã</h2>
+
+<input type="password" id="password" placeholder="Mật mã">
+<button onclick="checkPassword()">Xác nhận</button>
+
+<script>
+function checkPassword() {
+    const correctPassword = "123456"; // mật mã đúng
+    const input = document.getElementById("password").value;
+
+    if (input === correctPassword) {
+        window.location.href = "58E3.html";
+    } else {
+        alert("Sai mật mã!");
+    }
+}
+</script>
+
+</body>
+</html>

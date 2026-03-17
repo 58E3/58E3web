@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>58E3</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --accent: #7cffb2;
+            --glass: rgba(255,255,255,0.08);
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: radial-gradient(circle at top, #0f2027, #000);
+            color: #eaeaea;
+            min-height: 100vh;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 4rem 1rem 2rem;
+        }
+
+        .hero img {
+            max-width: 180px;
+            transition: transform .3s ease;
+        }
+
+        .hero img:hover {
+            transform: scale(1.05) rotate(-1deg);
+        }
+
+        /* Glass container */
+        .glass {
+            max-width: 1080px;
+            margin: auto;
+            padding: 2rem;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,.5);
+        }
+
+        /* Navbar */
+        .navbar {
+            border-radius: 14px;
+            background: rgba(0,0,0,0.6) !important;
+            backdrop-filter: blur(6px);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 4px;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width .3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Sections */
+        section {
+            margin-top: 3rem;
+        }
+
+        h1 span, h3 span {
+            color: var(--accent);
+        }
+
+        ol li {
+            margin-bottom: .5rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            font-size: .9rem;
+            opacity: .7;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding-top: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body data-bs-theme="dark">
+
+    <!-- Hero -->
+    <div class="hero">
+        <a href="https://gx.games/games/p5nijh/the-green-cube-in-website/tracks/248ec934-6061-4b7f-bafa-cdfcc949dea1/" target="_blank">
+            <img src="image/spt_player1_58.png" alt="58E3 logo">
+        </a>
+        <h1 class="mt-3">Chào mừng đến với trang web của <span>58E3</span> =3</h1>
+    </div>
+
+    <!-- Main content -->
+    <div class="glass">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">58E3</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="58E3.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="games.html">Games</a></li>
+                        <li class="nav-item"><a class="nav-link" href="character&story.html">Games</a></li>
+                        <li class="nav-item"><a class="nav-link" href="musics.html">Musics</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section>
+            <h3><span>58E3</span> là ai?</h3>
+            <ol>
+                <li>Tên thật: Hoàng Đức Tiến</li>
+                <li>Sinh năm 2010</li>
+                <li>Lập trình viên, nhà soạn nhạc, thiết kế đồ họa…bất cứ thứ gì miễn là có sự nghiệp và một con mèo =3</li>
+                <li>Rất thích Niko và mèo =3</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3><span>58E3</span> đã làm được gì?</h3>
+            <p>Tôi không chắc là đã làm được gì, nhưng bạn có thể xem ở mục <b>Games</b> và <b>Musics</b>.</p>
+            <p>Nếu rảnh tôi sẽ đăng thêm vài thứ trong đó =3</p>
+        </section>
+
+        <section>
+            <h3>Liên hệ</h3>
+            <p>Email: <span class="text-info">hoangductien2001@gmail.com</span></p>
+        </section>
+
+        <footer>
+            © 2026 · 58E3
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="sSQKA1gHIkObNlH3411go";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+    <script>
+
+        const user = localStorage.getItem("loggedUser");
+        
+        if(!user){
+            alert("Bạn phải đăng nhập để xem!");
+            window.location.href = "dangnhap.html";
+        }
+        
+        </script>
+</body>
+</html>
+

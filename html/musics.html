@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>58E3 · Musics</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --accent: #7cffb2;
+            --glass: rgba(255,255,255,0.08);
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Inter', system-ui, sans-serif;
+            background: radial-gradient(circle at top, #0f2027, #000);
+            color: #eaeaea;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 4rem 1rem 2rem;
+        }
+
+        .hero img {
+            max-width: 160px;
+            transition: transform .3s ease;
+        }
+
+        .hero img:hover {
+            transform: scale(1.05) rotate(-1deg);
+        }
+
+        /* Glass container */
+        .glass {
+            max-width: 1080px;
+            margin: auto;
+            padding: 2rem;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,.5);
+        }
+
+        /* Navbar */
+        .navbar {
+            border-radius: 14px;
+            background: rgba(0,0,0,0.6) !important;
+            backdrop-filter: blur(6px);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 4px;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width .3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        /* Music list */
+        .music-list {
+            margin-top: 2.5rem;
+            display: grid;
+            gap: 1.2rem;
+        }
+
+        .track {
+            background: rgba(0,0,0,.4);
+            border-radius: 14px;
+            padding: 1rem 1.2rem;
+            transition: .25s;
+        }
+
+        .track:hover {
+            background: rgba(0,0,0,.55);
+            transform: translateY(-2px);
+        }
+
+        .track-title {
+            font-size: .95rem;
+            margin-bottom: .5rem;
+        }
+
+        audio {
+            width: 100%;
+        }
+
+        .note {
+            font-size: .9rem;
+            opacity: .75;
+            margin-top: 1.5rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            font-size: .9rem;
+            opacity: .7;
+        }
+    </style>
+</head>
+
+<body data-bs-theme="dark">
+
+    <!-- Hero -->
+    <div class="hero">
+        <a href="https://gx.games/games/p5nijh/the-green-cube-in-website/tracks/248ec934-6061-4b7f-bafa-cdfcc949dea1/" target="_blank">
+            <img src="image/spt_player1_58.png" alt="58E3">
+        </a>
+        <h1 class="mt-3">Musics của <span style="color:var(--accent)">58E3</span></h1>
+        <p class="text-secondary">OST =3</p>
+    </div>
+
+    <!-- Main -->
+    <div class="glass">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">58E3</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="58E3.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="games.html">Games</a></li>
+                        <li class="nav-item"><a class="nav-link" href="character&story.html">Games</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="musics.html">Musics</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="note">
+            * Những bản có dấu (*) là bản chưa hoàn thiện hoặc có thể thay đổi.<br>
+            © Copyright by 58E3 — vui lòng không sử dụng khi chưa được cho phép =3
+        </div>
+
+        <!-- Music list -->
+        <div class="music-list">
+            <div class="track">
+                <div class="track-title">*Light Campaign – To the forest</div>
+                <audio src="music/to the forest.mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">*Light Campaign – The burning forest</div>
+                <audio src="music/the burning forest.mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">*Light Campaign – Light up</div>
+                <audio src="music/Light up.mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">*Light Campaign – Light up (heroic)</div>
+                <audio src="music/Light up (heroic).mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">*Light Campaign – For the Light</div>
+                <audio src="music/For the Light.mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">*Light Campaign – For the Light (heroic)</div>
+                <audio src="music/For the Light (heroic).mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">The Green Cube – The main screen</div>
+                <audio src="music/TGC the main screen.mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">The Green Cube – Time to solve</div>
+                <audio src="music/TGC time to solve.mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">The Green Cube – Bright spots in the night</div>
+                <audio src="music/TGC bright spots in the night.mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">The Green Cube – Upcoming night</div>
+                <audio src="music/TGC upcoming night1.mp3" controls></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-title">The Green Cube – Fight for free</div>
+                <audio src="music/TGC fight for free.mp3" controls></audio>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 · 58E3 · Musics 🎵
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="sSQKA1gHIkObNlH3411go";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Lever tutorial</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --accent: #7cffb2;
+            --glass: rgba(255,255,255,0.08);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Inter', system-ui, sans-serif;
+            background: radial-gradient(circle at top, #0f2027, #000);
+            color: #eaeaea;
+        }
+
+        .main-box {
+            width: 100%;
+            max-width: 420px;
+            padding: 2.5rem;
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,.6);
+            animation: fadeUp .6s ease;
+            text-align: center;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            margin-bottom: 1.5rem;
+        }
+
+        input {
+            width: 100%;
+            padding: .8rem .9rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,.25);
+            background: rgba(0,0,0,.4);
+            color: white;
+            outline: none;
+            transition: .25s;
+            margin-bottom: 1.2rem;
+        }
+
+        input:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 2px rgba(124,255,178,.25);
+        }
+
+        button {
+            width: 100%;
+            padding: .8rem;
+            border-radius: 14px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: .25s;
+            background: linear-gradient(135deg, var(--accent), #4fdc9a);
+            color: #0a1a12;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(124,255,178,.3);
+        }
+
+        .hint {
+            margin-top: 1rem;
+            font-size: .85rem;
+            opacity: .6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-box">
+    <h2>Nhập mật mã</h2>
+    <p>qrqlofxi</p>
+
+    <input type="password" id="password">
+    <button onclick="checkPassword()">Xác nhận</button>
+
+    <div class="hint">tutorial</div>
+</div>
+
+<script>
+
+window.onload = function () {
+    let count = 0;
+
+    let interval = setInterval(function () {
+        alert("Dễ mà phải không? =3");
+        alert("Na vậy thì chán lắm =3");
+        alert("Ngươi biết mã Caesar Cipher chứ? =3");
+        alert("Đúng vậy! Hãy giải đoạn mã dưới bằng mã Caesar Cipher Rot 23! =3");
+        count++;
+
+        if (count >= 1) {
+            clearInterval(interval);
+        }
+    }, 1000);
+};
+
+function checkPassword() {
+    const correctPassword = "tutorial"; // mật mã đúng
+    const input = document.getElementById("password").value;
+
+    if (input === correctPassword) {
+        window.location.href = "https://www.youtube.com/watch?v=N-kDkk6Ewno";
+    } else {
+        alert("Na =3");
+    }
+}
+</script>
+
+</body>
+</html>
